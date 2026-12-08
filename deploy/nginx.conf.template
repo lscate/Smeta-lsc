@@ -1,0 +1,30 @@
+# AI Catering v2: the Mini App (built Vue) and the API behind it.
+# __ROOT__ is the project directory on the server; certbot adds the TLS part.
+server {
+    listen 80;
+    server_name c.nio.design;
+
+    root __ROOT__/v2/web/dist;
+    index index.html;
+
+    location /api/ {
+        proxy_pass http://127.0.0.1:8900;
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        # LLM calls take up to a minute; voice uploads are small.
+        proxy_read_timeout 120s;
+        client_max_body_size 5m;
+    }
+
+    location /assets/ {
+        expires 30d;
+        add_header Cache-Control "public, immutable";
+    }
+
+    # Vue router in history mode: every page path is index.html.
+    location / {
+        add_header Cache-Control "no-cache";
+        try_files $uri /index.html;
+    }
+}

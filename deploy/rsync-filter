@@ -1,0 +1,29 @@
+# Allow list of what goes to the server (rsync --filter="merge ..."). Everything else in
+# the working tree stays local: passports, contracts, call recordings, v1, .env, runtime/.
+- __pycache__/
+- .DS_Store
+- /v2/web/node_modules/
++ /pyproject.toml
++ /deploy/***
++ /v2/***
++ /data/
++ /data/configProject_Sheet1.csv
++ /data/menu_exclusions.json
+# v1 document generators reused by v2 (v2/adapters/documents.py) and their templates.
++ /catering_bot/
++ /catering_bot/*.py
++ /data/doc/
++ /data/doc/LSC.html
++ /data/calculates/
++ /data/calculates/*.xlsx
++ /data/kp/
++ /data/kp/images/
++ /data/kp/images/0*.png
++ /data/kp/dishes/
++ /data/kp/dishes/*.jpg
+# Server-side state is protected from --delete.
+P /.env
+P /.venv/***
+P /runtime/***
+P /backups/***
+- *

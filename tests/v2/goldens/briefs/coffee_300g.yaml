@@ -1,0 +1,7 @@
+# Целевой кейс этапа 3 (04-planning-pipeline.md, «Разбор целевого кейса»):
+# v1 давал на этот бриф 1 110 г/гость и +24% к бюджету без единого предупреждения.
+guests: 50
+formats: [coffee_break]
+budget_per_guest: 3000
+grams_per_guest: 300
+city: Москва

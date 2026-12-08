@@ -1,0 +1,7 @@
+{
+  "1099": ["international", "no_animal_protein", "potato", "baked", "rustic"],
+  "1100": ["international", "no_animal_protein", "potato", "fried", "spicy"],
+  "1101": ["international", "no_animal_protein", "vegetables", "mushroom", "grilled", "light", "fresh"],
+  "1102": ["international", "no_animal_protein", "vegetables", "pesto", "baked", "light"],
+  "1103": ["international", "no_animal_protein", "vegetables", "grains", "light", "fresh"]
+}

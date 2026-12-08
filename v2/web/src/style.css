@@ -1,0 +1,160 @@
+:root {
+  --catalog-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, monospace;
+}
+
+/* The ₽/г column is the one a manager sorts and compares by, so it is set in tabular
+   figures: digits have to line up vertically to be read as a column of numbers. */
+.cell-number {
+  font-family: var(--catalog-mono);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.cell-specific {
+  font-weight: 600;
+}
+
+.cell-specific--none {
+  color: var(--bs-secondary-color);
+  font-weight: 400;
+}
+
+.catalog-table th.sortable {
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.catalog-table th.sortable:hover {
+  background-color: var(--bs-tertiary-bg);
+}
+
+.catalog-table td {
+  vertical-align: middle;
+}
+
+.row-blocked {
+  background-color: var(--bs-warning-bg-subtle);
+}
+
+.taxonomy {
+  font-size: 0.75rem;
+  line-height: 1.25;
+  color: var(--bs-secondary-color);
+}
+
+.histogram-bar {
+  fill: var(--bs-primary);
+  opacity: 0.75;
+}
+
+.histogram-bar--overflow {
+  fill: var(--bs-secondary);
+}
+
+.histogram-marker {
+  stroke: var(--bs-danger);
+  stroke-width: 1;
+  stroke-dasharray: 3 2;
+}
+
+.histogram-label {
+  font-size: 9px;
+  fill: var(--bs-secondary-color);
+}
+
+/* The rules page: a slot card is dense, so its hints get their own scale rather than
+   Bootstrap's `.small`, which is still too loud next to an input. */
+.rules-hint {
+  font-size: 0.7rem;
+  line-height: 1.3;
+}
+
+.rules-table td {
+  vertical-align: top;
+}
+
+.rules-format {
+  min-width: 6.5rem;
+  font-size: 0.75rem;
+}
+
+.rules-history {
+  max-height: 12rem;
+  overflow-y: auto;
+}
+
+.slot-handle {
+  cursor: grab;
+  user-select: none;
+}
+
+/* `/debug`: the three target indicators and the estimate sheet. */
+.target-track {
+  position: relative;
+  height: 0.6rem;
+  margin: 0.3rem 0 0.15rem;
+  background: var(--bs-tertiary-bg);
+  border-radius: 0.3rem;
+}
+
+.target-band {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: var(--bs-success-bg-subtle);
+  border: 1px solid var(--bs-success-border-subtle);
+  border-radius: 0.3rem;
+}
+
+.target-mark {
+  position: absolute;
+  top: -0.15rem;
+  bottom: -0.15rem;
+  width: 1px;
+  background: var(--bs-secondary-color);
+}
+
+.target-dot {
+  position: absolute;
+  top: 50%;
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  border: 2px solid var(--bs-body-bg);
+}
+
+.estimate-table .estimate-line {
+  cursor: pointer;
+}
+
+.estimate-table .estimate-slot td {
+  background: var(--bs-tertiary-bg);
+  border-top: 1px solid var(--bs-border-color);
+}
+
+.estimate-table .estimate-slot--first td {
+  border-top: 2px solid var(--bs-dark-border-subtle);
+}
+
+.debug-side-body {
+  max-height: 75vh;
+  overflow-y: auto;
+}
+
+.trace-step summary {
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.brief-form .form-label {
+  color: var(--bs-secondary-color);
+}
+
+.estimate-chat-messages {
+  min-height: 16rem;
+  max-height: 55vh;
+  overflow-y: auto;
+}

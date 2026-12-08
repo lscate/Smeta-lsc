@@ -1,0 +1,158 @@
+{
+  "version": 2,
+  "categories": [
+    {
+      "code": "cuisine",
+      "name": "Кухня и направление",
+      "description": "География и узнаваемое кулинарное направление. У блюда может быть несколько тегов.",
+      "tags": [
+        {"code": "international", "name": "Международная / нейтральная", "synonyms": ["международная", "нейтральная", "интернациональная"]},
+        {"code": "european", "name": "Европейская", "synonyms": ["европейская", "европа"]},
+        {"code": "mediterranean", "name": "Средиземноморская", "synonyms": ["средиземноморская", "средиземноморье"]},
+        {"code": "italian", "name": "Итальянская", "parent": "european", "synonyms": ["итальянская", "италия"]},
+        {"code": "french", "name": "Французская", "parent": "european", "synonyms": ["французская", "франция"]},
+        {"code": "russian", "name": "Русская", "synonyms": ["русская", "россия"]},
+        {"code": "scandinavian", "name": "Скандинавская", "parent": "european", "synonyms": ["скандинавская", "скандинавия", "северная кухня"]},
+        {"code": "asian", "name": "Азиатская", "synonyms": ["азиатская", "азия"]},
+        {"code": "pan_asian", "name": "Паназиатская", "parent": "asian", "synonyms": ["паназиатская", "паназия"]},
+        {"code": "japanese", "name": "Японская", "parent": "asian", "synonyms": ["японская", "япония", "суши", "роллы"]},
+        {"code": "chinese", "name": "Китайская", "parent": "asian", "synonyms": ["китайская", "китай"]},
+        {"code": "korean", "name": "Корейская", "parent": "asian", "synonyms": ["корейская", "корея"]},
+        {"code": "thai", "name": "Тайская", "parent": "asian", "synonyms": ["тайская", "таиланд"]},
+        {"code": "indian", "name": "Индийская", "parent": "asian", "synonyms": ["индийская", "индия"]},
+        {"code": "caucasian", "name": "Кавказская", "synonyms": ["кавказская", "кавказ"]},
+        {"code": "georgian", "name": "Грузинская", "parent": "caucasian", "synonyms": ["грузинская", "грузия"]},
+        {"code": "armenian", "name": "Армянская", "parent": "caucasian", "synonyms": ["армянская", "армения"]},
+        {"code": "middle_eastern", "name": "Ближневосточная", "synonyms": ["ближневосточная", "арабская", "восточная кухня"]},
+        {"code": "american", "name": "Американская", "synonyms": ["американская", "америка"]},
+        {"code": "mexican", "name": "Мексиканская", "synonyms": ["мексиканская", "мексика"]},
+        {"code": "fusion", "name": "Фьюжн / авторская", "synonyms": ["фьюжн", "авторская"]}
+      ]
+    },
+    {
+      "code": "protein",
+      "name": "Основной белок",
+      "description": "Тип основного животного белка. Это отдельная ось, не часть кухни.",
+      "tags": [
+        {"code": "meat", "name": "Мясо", "synonyms": ["мясо", "мясные"]},
+        {"code": "beef", "name": "Говядина", "parent": "meat", "synonyms": ["говядина", "говяжий", "ростбиф"]},
+        {"code": "veal", "name": "Телятина", "parent": "meat", "synonyms": ["телятина"]},
+        {"code": "pork", "name": "Свинина", "parent": "meat", "synonyms": ["свинина", "свиной", "поросенок", "бекон", "ветчина"]},
+        {"code": "lamb", "name": "Баранина / ягненок", "parent": "meat", "synonyms": ["баранина", "ягненок", "барашек"]},
+        {"code": "rabbit", "name": "Кролик", "parent": "meat", "synonyms": ["кролик"]},
+        {"code": "poultry", "name": "Птица", "synonyms": ["птица"]},
+        {"code": "chicken", "name": "Курица", "parent": "poultry", "synonyms": ["курица", "куриные", "цыпленок"]},
+        {"code": "turkey", "name": "Индейка", "parent": "poultry", "synonyms": ["индейка"]},
+        {"code": "duck", "name": "Утка", "parent": "poultry", "synonyms": ["утка", "утиные"]},
+        {"code": "fish", "name": "Рыба", "synonyms": ["рыба", "рыбные"]},
+        {"code": "red_fish", "name": "Красная рыба", "parent": "fish", "synonyms": ["красная рыба"]},
+        {"code": "white_fish", "name": "Белая рыба", "parent": "fish", "synonyms": ["белая рыба", "треска", "судак"]},
+        {"code": "salmon", "name": "Лосось / семга", "parent": "red_fish", "synonyms": ["лосось", "семга"]},
+        {"code": "trout", "name": "Форель", "parent": "red_fish", "synonyms": ["форель"]},
+        {"code": "tuna", "name": "Тунец", "parent": "fish", "synonyms": ["тунец"]},
+        {"code": "seafood", "name": "Морепродукты", "synonyms": ["морепродукты", "морские гады"]},
+        {"code": "shrimp", "name": "Креветки", "parent": "seafood", "synonyms": ["креветки"]},
+        {"code": "crab", "name": "Краб", "parent": "seafood", "synonyms": ["краб", "крабовые"]},
+        {"code": "shellfish", "name": "Моллюски", "parent": "seafood", "synonyms": ["моллюски", "мидии", "устрицы", "гребешок"]},
+        {"code": "squid_octopus", "name": "Кальмар / осьминог", "parent": "seafood", "synonyms": ["кальмар", "осьминог"]},
+        {"code": "no_animal_protein", "name": "Без животного белка", "synonyms": ["без животного белка", "постные"]}
+      ]
+    },
+    {
+      "code": "ingredient",
+      "name": "Основные ингредиенты",
+      "description": "Только доминирующие ингредиенты, влияющие на выбор; не полная технологическая карта.",
+      "tags": [
+        {"code": "cheese", "name": "Сыр", "synonyms": ["сыр", "сырные"]},
+        {"code": "soft_cheese", "name": "Мягкий / рассольный сыр", "parent": "cheese", "synonyms": ["моцарелла", "фета", "бри", "мягкий сыр", "творожный сыр"]},
+        {"code": "aged_cheese", "name": "Выдержанный твердый сыр", "parent": "cheese", "synonyms": ["пармезан", "твердый сыр", "выдержанный сыр"]},
+        {"code": "potato", "name": "Картофель", "synonyms": ["картофель", "картошка"]},
+        {"code": "mushroom", "name": "Грибы", "synonyms": ["грибы", "шампиньоны", "трюфель"]},
+        {"code": "tomato", "name": "Томаты", "synonyms": ["томаты", "помидоры"]},
+        {"code": "vegetables", "name": "Овощи", "synonyms": ["овощи", "овощные"]},
+        {"code": "legumes", "name": "Бобовые", "synonyms": ["бобовые", "нут", "фасоль", "чечевица"]},
+        {"code": "avocado", "name": "Авокадо", "synonyms": ["авокадо"]},
+        {"code": "egg", "name": "Яйцо", "synonyms": ["яйцо", "яйца"]},
+        {"code": "rice", "name": "Рис", "synonyms": ["рис"]},
+        {"code": "grains", "name": "Крупы / злаки", "synonyms": ["крупы", "злаки", "булгур", "киноа"]},
+        {"code": "pasta", "name": "Паста / лапша", "synonyms": ["паста", "лапша", "макароны"]},
+        {"code": "bread_pastry", "name": "Хлеб / выпечка", "synonyms": ["хлеб", "выпечка", "булочки"]},
+        {"code": "fruit", "name": "Фрукты", "synonyms": ["фрукты", "фруктовые"]},
+        {"code": "berries", "name": "Ягоды", "parent": "fruit", "synonyms": ["ягоды", "клубника", "малина"]},
+        {"code": "nuts", "name": "Орехи", "synonyms": ["орехи", "фундук", "миндаль", "кешью"]},
+        {"code": "caviar", "name": "Икра", "synonyms": ["икра"]},
+        {"code": "mayonnaise", "name": "Майонез", "synonyms": ["майонез"]},
+        {"code": "cream_sauce", "name": "Сливочный соус", "synonyms": ["сливочный соус", "сливки"]},
+        {"code": "pesto", "name": "Песто", "synonyms": ["песто"]}
+      ]
+    },
+    {
+      "code": "character",
+      "name": "Характер и стиль",
+      "description": "Мягкие признаки для ранжирования и выдерживания общего направления меню.",
+      "tags": [
+        {"code": "light", "name": "Легкое", "synonyms": ["легкие", "легкое"]},
+        {"code": "hearty", "name": "Сытное", "synonyms": ["сытные", "плотные"]},
+        {"code": "fresh", "name": "Свежее / освежающее", "synonyms": ["свежие", "освежающие"]},
+        {"code": "delicate", "name": "Деликатное", "synonyms": ["деликатные", "нежные"]},
+        {"code": "rich", "name": "Насыщенное", "synonyms": ["насыщенные", "яркий вкус"]},
+        {"code": "spicy", "name": "Острое / пряное", "synonyms": ["острые", "пряные", "с перчинкой"]},
+        {"code": "classic", "name": "Классическое / узнаваемое", "synonyms": ["классика", "классические", "традиционные", "привычные"]},
+        {"code": "modern", "name": "Современное", "synonyms": ["современные", "актуальные"]},
+        {"code": "unusual", "name": "Необычное / небанальное", "synonyms": ["необычные", "небанальные", "оригинальные", "удивить", "экзотика"]},
+        {"code": "elegant", "name": "Элегантное / изящное", "synonyms": ["элегантные", "изысканные", "изящные", "утонченные"]},
+        {"code": "rustic", "name": "Домашнее / рустикальное", "synonyms": ["домашние", "рустикальные"]},
+        {"code": "festive", "name": "Праздничное", "synonyms": ["праздничные", "торжественные"]}
+      ]
+    },
+    {
+      "code": "cooking",
+      "name": "Способ приготовления",
+      "description": "Основная техника приготовления или обработки блюда.",
+      "tags": [
+        {"code": "raw", "name": "Сырое / тартар / карпаччо", "synonyms": ["тартар", "карпаччо", "севиче", "сырые"]},
+        {"code": "salted", "name": "Соленое / слабосоленое", "synonyms": ["слабосоленые", "соленые"]},
+        {"code": "smoked", "name": "Копченое", "synonyms": ["копченые", "копчености"]},
+        {"code": "marinated", "name": "Маринованное", "synonyms": ["маринованные", "маринад"]},
+        {"code": "grilled", "name": "Гриль", "synonyms": ["гриль", "мангал", "барбекю"]},
+        {"code": "baked", "name": "Запеченное", "synonyms": ["запеченные", "из духовки"]},
+        {"code": "fried", "name": "Жареное / во фритюре", "synonyms": ["жареные", "фритюр", "хрустящие"]},
+        {"code": "boiled", "name": "Вареное", "synonyms": ["вареные", "отварные"]},
+        {"code": "stewed", "name": "Тушеное / томленое", "synonyms": ["тушеные", "томленые"]},
+        {"code": "steamed", "name": "На пару", "synonyms": ["на пару"]}
+      ]
+    },
+    {
+      "code": "dietary",
+      "name": "Диетические признаки",
+      "description": "Назначать только по подтвержденному составу, не по предположению модели.",
+      "sensitive": true,
+      "tags": [
+        {"code": "vegetarian", "name": "Вегетарианское"},
+        {"code": "vegan", "name": "Веганское"},
+        {"code": "gluten_free", "name": "Без глютена"},
+        {"code": "lactose_free", "name": "Без лактозы"}
+      ]
+    },
+    {
+      "code": "allergen",
+      "name": "Аллергены",
+      "description": "Только подтвержденные технологической картой аллергены; автотеги LLM нельзя считать достаточными.",
+      "sensitive": true,
+      "tags": [
+        {"code": "allergen_gluten", "name": "Глютен"},
+        {"code": "allergen_milk", "name": "Молоко"},
+        {"code": "allergen_egg", "name": "Яйцо"},
+        {"code": "allergen_fish", "name": "Рыба"},
+        {"code": "allergen_crustaceans", "name": "Ракообразные"},
+        {"code": "allergen_molluscs", "name": "Моллюски"},
+        {"code": "allergen_nuts", "name": "Орехи"},
+        {"code": "allergen_peanuts", "name": "Арахис"},
+        {"code": "allergen_soy", "name": "Соя"},
+        {"code": "allergen_sesame", "name": "Кунжут"},
+        {"code": "allergen_mustard", "name": "Горчица"},
+        {"code": "allergen_celery", "name": "Сельдерей"}
+      ]
+    }
+  ]
+}
